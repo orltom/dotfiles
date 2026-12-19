@@ -19,8 +19,8 @@ hl.env("XDG_SESSION_DESKTOP", "Hyprland")
 
 -- Paths are relative to hyprland.lua, and each require() gets its own scope,
 -- so an error in one of these will not kill the rest of this file.
-require("monitor-mobile")
-require("workspaces")
+--require("monitor-mobile")
+--require("workspaces")
 
 
 ---------------------
@@ -304,4 +304,11 @@ hl.window_rule({
     float        = true,
     move         = { "cursor_x-(window_w*0.5)", "cursor_y-(window_h*0.5)" },
     stay_focused = true,
+})
+
+-- Float the Android emulator window (class "Emulator") instead of tiling it
+hl.window_rule({
+    match  = { class = "^(Emulator)$" },
+    float  = true,
+    center = true,
 })

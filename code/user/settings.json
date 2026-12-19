@@ -75,7 +75,7 @@
         "editor.defaultFormatter": "redhat.vscode-yaml"
     },
     "security.workspace.trust.untrustedFiles": "open",
-    "terminal.integrated.fontFamily": "'JetBrains Mono','Symbols Nerd Font Mono'",
+    "terminal.integrated.fontFamily": "'JetBrains Mono','Symbols Nerd Font'",
     "terminal.integrated.fontSize": 13,
     "claudeCode.preferredLocation": "panel",
     "git.openRepositoryInParentFolders": "always",
@@ -88,5 +88,16 @@
     "editor.fontSize": 15,
     "editor.mouseWheelZoom": true,
     "chat.viewSessions.orientation": "stacked",
+    "[dart]": {
+        "editor.formatOnSave": true,
+        "editor.formatOnType": true,
+        "editor.rulers": [
+            80
+        ],
+        "editor.selectionHighlight": false,
+        "editor.tabCompletion": "onlySnippets",
+        "editor.wordBasedSuggestions": "off"
+    },
+    "claudeCode.hideOnboarding": true,
     "workbench.colorTheme": "Monokai",
 }
